@@ -1,12 +1,12 @@
 {
   "format": 1,
   "title": {
-    "en": "pmmxd · DSH plugins",
+    "en": "pmmxd DSH plugins",
     "zh": "pmmxd 的 DSH 插件"
   },
   "description": {
-    "en": "Plugins for DeepSeek Harness by pmmxd.",
-    "zh": "pmmxd 写给自己用的 DeepSeek Harness 插件。"
+    "en": "Independent DeepSeek Harness plugins by pmmxd.",
+    "zh": "pmmxd 独立开发的 DeepSeek Harness 插件。"
   },
   "metadata": {
     "categories": {
