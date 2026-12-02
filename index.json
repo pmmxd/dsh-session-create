@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "title": {
+    "en": "pmmxd · DSH plugins",
+    "zh": "pmmxd 的 DSH 插件"
+  },
+  "description": {
+    "en": "Plugins for DeepSeek Harness by pmmxd.",
+    "zh": "pmmxd 写给自己用的 DeepSeek Harness 插件。"
+  },
+  "metadata": {
+    "categories": {
+      "session": {
+        "title": {
+          "en": "Sessions",
+          "zh": "会话"
+        }
+      }
+    },
+    "labels": {},
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-session-create",
+      "title": {
+        "en": "Session Create",
+        "zh": "新建对话"
+      },
+      "description": {
+        "en": "Gives the model a session_create tool: open a new conversation in a chosen workspace, optionally with its first message queued so it starts working on its own.",
+        "zh": "给模型一个 session_create 工具：在指定工作区开一个干净的新会话，还能把第一条任务直接投进去让它自己开工。"
+      },
+      "icon": "icon.png",
+      "author": "pmmxd",
+      "homepage": "https://github.com/pmmxd/dsh-session-create",
+      "repository": {
+        "url": "https://github.com/pmmxd/dsh-session-create"
+      },
+      "metadata": {
+        "category": "session",
+        "keywords": [
+          "session",
+          "conversation",
+          "workspace",
+          "tool"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.1",
+          "publishTimestamp": 1796211053,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/pmmxd/dsh-session-create.git",
+            "commit": "dba8a3ffff655bb28efda5f5848f0c7fe4daddd0"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.1"
+          }
+        }
+      ]
+    }
+  ]
+}
