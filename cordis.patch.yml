@@ -1,0 +1,7 @@
+# dsh-session-create — bundle patch
+#
+# Mounted through the profile's `dsh.profile.bundles`: the id is the loader
+# entry id, the name must be the package name so host-side resolution works.
+- insert:
+    - id: tool-session-create
+      name: 'dsh-session-create'

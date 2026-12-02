@@ -1,0 +1,45 @@
+{
+  "name": "dsh-session-create",
+  "version": "0.2.1",
+  "description": "DSH plugin: gives the agent a session_create tool so it can open a new conversation in a chosen workspace, optionally with a first message.",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "cordis.patch.yml",
+    "README.md",
+    "package.json"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "cordis",
+    "session",
+    "conversation"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.5",
+    "@deepseek-ai/dsh-llm": "^0.2.1-rc.1",
+    "@deepseek-ai/dsh-tools": "^0.2.1-rc.1"
+  },
+  "license": "MIT",
+  "author": "pmmxd",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pmmxd/dsh-session-create.git"
+  },
+  "homepage": "https://github.com/pmmxd/dsh-session-create#readme",
+  "bugs": {
+    "url": "https://github.com/pmmxd/dsh-session-create/issues"
+  }
+}
