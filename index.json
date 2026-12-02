@@ -55,7 +55,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/pmmxd/dsh-session-create.git",
-            "commit": "dba8a3ffff655bb28efda5f5848f0c7fe4daddd0"
+            "commit": "321c915524eb91d0f3f75907202e56596c23e29b"
           },
           "engines": {
             "dsh": ">=0.2.1-rc.1"
